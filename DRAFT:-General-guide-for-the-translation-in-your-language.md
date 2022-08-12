@@ -42,4 +42,32 @@ And it's nice to:
 <details>
 <summary>a diagram by @veaba</summary>
 <img src="https://user-images.githubusercontent.com/206848/184356335-f66f71f1-0427-4207-a226-f51dc1bb4962.png" />
+
+<!-- maybe we neet svg, mermaid can not click the links in Github.  -->
+
+```mermaid
+graph TD
+    start[Start] -->|Apply| container(Maintainer) --> |Clone| clone(vuejs/docs)
+    clone --> update{Has upstream repo <br> been updated?}
+    update --> |yes| bese1(Pull upstream update) --> |Best prctice| best2(Automatic pull + manual merged)
+    update --> |no| translate(Translate) --> |Best pritice| best3(Chapter Request Lists)
+    translate --> review(Review) --> |Best pritice| best4(Projects Tracking)
+    review --> merged(Merged)
+    merged --> deploy(Deploy) --> |Best pritice| best5(Best pritice: netlify.com)
+    deploy --> done(Done) --> |Apply for a subdomain of vuejs-translations org| best6(like: cn.vuejs.org)
+    deploy --> |redeploy| update
+    done --> EDN(End)
+    click container "https://github.com/vuejs-translations/guidelines/discussions"
+    click clone "https://github.com/vuejs-translations/docs-zh-cn"
+    click bese1 "https://github.com/vuejs-translations/docs-zh-cn/pull/122/files"
+    click bese2 "https://github.com/vuejs-translations/docs-zh-cn/blob/main/scripts/sync.js"
+    click bese3 "https://github.com/vuejs-translations/docs-zh-cn/issues?q=is%3Aissue+is%3Aclosed++%E7%BF%BB%E8%AF%91"
+    click bese4 "https://github.com/vuejs-translations/docs-zh-cn/projects?query=is%3Aclosed&type=classic"
+    click bese5 "https://www.netlify.com/"
+    click bese6 "https://cn.vuejs.org/"
+
+```
+
+
+
 </details>

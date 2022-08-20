@@ -25,19 +25,43 @@ And it's nice to:
 
 ## Details for each step and recommended tools & platforms
 
-(WIP)
+- How to find other people to work together?
 
-- How to find other people work together?
+  You can check out this [GitHub Discusions](https://github.com/vuejs-translations/guidelines/discussions) to find the ongoing translation or create a new one.
+
 - How to set up a CI/CD strategy with Netlify?
+
+  Usually, just reusing the [config](https://github.com/vuejs/docs/blob/main/netlify.toml) from the original English repo would be OK. However, you can still manually set them up in other ways which are mentioned on their [docs](https://docs.netlify.com/site-deploys/overview/).
+
+  Another notable thing is the static routing setup about the [`_redirects`](https://github.com/vuejs/docs/blob/main/src/public/_redirects) and the [`_headers`](https://github.com/vuejs/docs/blob/main/src/public/_headers). Please double-check whether it's suitable for your scenarios and deployment environment. For more information, here are the [docs](https://docs.netlify.com/routing/overview/). Also, don't forget to modify the [`CNAME`](https://github.com/vuejs/docs/blob/main/src/public/CNAME) to your own CNAME appropriately.
+
 - How to translate the VitePress theme behind the docs?
-- How to organize people translate articles together by GitHub issues, PRs, and projects?
+
+  You can edit all of them via the VitePress [config file](https://github.com/vuejs/docs/blob/main/.vitepress/config.ts), including `title`, `description`, and the `nav`, `sidebar`, `i18n` fields in `themeConfig`.
+
+  For setting up `themeConfig.i18n`, there is a general [template](https://github.com/vuejs/theme/blob/b3fdf859218e7e541ecfd8f3142c123f12281299/demo/.vitepress/config.js#L354:L388)
+
+  For all the above, there is also a Chinese config as an [example](https://github.com/vuejs-translations/docs-zh-cn/blob/main/.vitepress/config.ts) you can refer to.
+
+- How to organize people to translate articles together by GitHub issues, PRs, and projects?
+
+  (WIP https://github.com/vuejs-translations/docs-zh-cn/issues/8)
+
 - How to sync up from the English docs?
-- How to deploy your docs by GitHub Pages?
-- How to deploy your docs by Netlify?
+
+  (WIP 协作指南 -> 如何定期同步最新的翻译等网站改动)
+
+- How to deploy your docs easily?
+
+  You can choose any mainstream services, like GitHub Pages, Netlify, etc.
+
+  And here is a GitHub Action config file for the Chinese doc site as an [example](https://github.com/vuejs-translations/docs-zh-cn/blob/main/.github/workflows/deploy.yml) to refer to.
 
 ## Other suggestions
 
-(WIP)
+- You can consider adding an issue template. Here is the bug report issue template for the Chinese doc site as an [example](https://github.com/vuejs-translations/docs-zh-cn/blob/main/.github/ISSUE_TEMPLATE/bug_report.yaml) to refer to.
+- You can consider adding some credits for contributors. Here is the credit image generator for Chinese doc site as an [example](https://github.com/ShenQingchuan/github-contributor-svg-generator) to refer to.
+- You can create a PR back to the [translations](https://vuejs.org/translations/) index page to add a link to your doc site once it's completed.
 
 <details>
 <summary>a diagram by @veaba</summary>
@@ -67,7 +91,4 @@ graph TD
     click bese6 "https://cn.vuejs.org/"
 
 ```
-
-
-
 </details>

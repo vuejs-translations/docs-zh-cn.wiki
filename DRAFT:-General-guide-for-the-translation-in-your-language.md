@@ -65,7 +65,9 @@ And it's nice to:
 
 <details>
 <summary>a diagram by @veaba</summary>
-<img src="https://user-images.githubusercontent.com/206848/184356335-f66f71f1-0427-4207-a226-f51dc1bb4962.png" />
+
+![diagram-docs-zh-cn](https://user-images.githubusercontent.com/8652596/185786106-9778b284-4649-46f0-9022-a82c3258bde2.svg)
+
 
 <!-- maybe we neet svg, mermaid can not click the links in Github.  -->
 
